@@ -1,5 +1,5 @@
 {
-  "version": "1.14",
+  "version": "1.15",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -2277,6 +2277,12 @@
           "youtube": "https://youtu.be/FYZprzoPK_8"
         },
         {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/86oa-rGDwqk"
+        },
+        {
           "instrument": "C_Part",
           "display": "🟦🟦 C Part",
           "detail": "Violin/Flute • Eb/Cm • 3 Flats",
@@ -2287,6 +2293,12 @@
           "display": "🟥🟥 Eb Part",
           "detail": "Alto Sax • C/Am",
           "youtube": "https://youtu.be/gik0ZVT6D6I"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • C/Am",
+          "youtube": "https://youtu.be/XHSkOkM9VXQ"
         }
       ]
     },
