@@ -1,5 +1,5 @@
 {
-  "version": "1.16",
+  "version": "1.17",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -2219,7 +2219,7 @@
       ]
     },
     {
-      "name": "Coventry Carol",
+      "name": "Coventry Carol V2",
       "artist": "Christmas",
       "genre": "Christmas",
       "year": 1591,
@@ -2228,38 +2228,38 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
-          "youtube": "https://youtu.be/eBL4jNL65LM"
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
+          "youtube": "https://youtu.be/_6O18jjNNnc"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
-          "youtube": "https://youtu.be/_S8hgbV3tzw"
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
+          "youtube": "https://youtu.be/EYVEPoxfPlU"
         },
         {
           "instrument": "C_Part",
           "display": "🟦🟦 C Part",
           "detail": "Violin/Flute • Bb/Gm • 2 Flats",
-          "youtube": "https://youtu.be/3XDSLyMJ-yY"
+          "youtube": "https://youtu.be/lD9Ngn9Uaks"
         },
         {
           "instrument": "C_Part_Practice",
           "display": "🟦🟦 🟨🟨 C Part with Lead",
           "detail": "Violin/Flute • Bb/Gm • 2 Flats",
-          "youtube": "https://youtu.be/xmldnmLQK0U"
+          "youtube": "https://youtu.be/cxwDn9IkOSI"
         },
         {
           "instrument": "Eb_Part",
           "display": "🟥🟥 Eb Part",
           "detail": "Alto Sax • G/Em • 1 Sharp",
-          "youtube": "https://youtu.be/uOQ5DG2BSbs"
+          "youtube": "https://youtu.be/EBFIgrwVo_M"
         },
         {
           "instrument": "Eb_Part_Practice",
           "display": "🟥🟥 🟨🟨 Eb Part with Lead",
           "detail": "Alto Sax • G/Em • 1 Sharp",
-          "youtube": "https://youtu.be/bUg_upvVl7E"
+          "youtube": "https://youtu.be/EZ44HxIC6Xc"
         }
       ]
     },
@@ -3767,13 +3767,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/GNAnrSG3Yhs"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/UUJDTFTiANc"
         },
         {
@@ -3787,6 +3787,12 @@
           "display": "🟥🟥 Eb Part",
           "detail": "Alto Sax • A/F#m • 3 Sharps",
           "youtube": "https://youtu.be/XDU1Y2vSlmY"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/E3eqKV1ZlG4"
         }
       ]
     },
@@ -14624,6 +14630,51 @@
       ]
     },
     {
+      "name": "Good King Wenceslas",
+      "artist": "Carol",
+      "genre": "Christmas",
+      "year": 1853,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/575862",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/t4RLFG_Joaw"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/JkC_KOjndtQ"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/PUYZDrlJcfQ"
+        },
+        {
+          "instrument": "C_Part_Practice",
+          "display": "🟦🟦 🟨🟨 C Part with Lead",
+          "detail": "Violin/Flute • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/ClG6NYhPpW0"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/hTdvzga8GZE"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/vChwA9vYnhw"
+        }
+      ]
+    },
+    {
       "name": "Moonlight Shadow",
       "artist": "Mike Oldfield",
       "genre": "Pop",
@@ -14659,6 +14710,123 @@
           "display": "🟥🟥 🟨🟨 Eb Part with Lead",
           "detail": "Alto Sax • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/0QzFH1KUV6I"
+        }
+      ]
+    },
+    {
+      "name": "Jingle Bell Rock",
+      "artist": "Jim Boothe",
+      "genre": "Christmas",
+      "year": 1957,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/576707",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/mZiRu2J9TA8"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/fBV3OqA9GqM"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • C/Am",
+          "youtube": "https://youtu.be/uXuUB5epYaM"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/qKgF9hxhXmg"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/vrhNFE0aR70"
+        }
+      ]
+    },
+    {
+      "name": "We Wish You A Merry Christmas",
+      "artist": "Trad",
+      "genre": "Christmas",
+      "year": 1935,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/577432",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/zBoB2CQ4Oko"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/0nOZ_eNCHiA"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/gkCuQY5dI-c"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/CJRvnawguIs"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/d-zANRUrpbQ"
+        }
+      ]
+    },
+    {
+      "name": "Jingle Bells Swing",
+      "artist": "Trad",
+      "genre": "Christmas",
+      "year": 1960,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/578676",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
+          "youtube": "https://youtu.be/xJB5b88m4uc"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
+          "youtube": "https://youtu.be/VcFh0OuEjiU"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • Bb/Gm • 2 Flats",
+          "youtube": "https://youtu.be/V6Jx6vc-F5U"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/AlJKdioGGDY"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/sT1qWVoJen0"
         }
       ]
     },
@@ -14755,6 +14923,45 @@
           "display": "🟥🟥 🟨🟨 Eb Part with Lead",
           "detail": "Alto Sax • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/gXu4j6x8CGY"
+        }
+      ]
+    },
+    {
+      "name": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "genre": "Christmas",
+      "year": 1958,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/584630",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/8W0R0kJGZS0"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/0kDMLZsj3t8"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • Eb/Cm • 3 Flats",
+          "youtube": "https://youtu.be/mEL00QmFOCA"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • C/Am",
+          "youtube": "https://youtu.be/6yKY3NbNq5U"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • C/Am",
+          "youtube": "https://youtu.be/SbGQvRsGX60"
         }
       ]
     },
@@ -14929,6 +15136,78 @@
           "display": "🟥🟥 🟨🟨 Eb Part with Lead",
           "detail": "Alto Sax • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/RyY1pvvzGTg"
+        }
+      ]
+    },
+    {
+      "name": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "genre": "Christmas",
+      "year": 1950,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/599378",
+      "parts": [
+        {
+          "instrument": "Bb_Low_Part",
+          "display": "🟩🟩 Bb Low Part",
+          "detail": "Clarinet/Trumpet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/xUA4JzLhTl4"
+        },
+        {
+          "instrument": "Bb_Low_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Low Part with Lead",
+          "detail": "Clarinet/Trumpet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/0Xim1CpSGXk"
+        },
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/2jyO5UBYH8Y"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/oudC-miqMMk"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • C/Am",
+          "youtube": "https://youtu.be/FkOau1EgWhg"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/oPy2M2oKvb0"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/2AhtoQF9nC4"
+        }
+      ]
+    },
+    {
+      "name": "Carol Of The Bells Lower",
+      "artist": "Trad",
+      "genre": "Christmas",
+      "year": 1916,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/606517",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Clarinet/Trumpet • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/z7cKKIyEJjs"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Clarinet/Trumpet • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/9xHKg--oFMM"
         }
       ]
     }
