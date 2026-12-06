@@ -1,5 +1,5 @@
 {
-  "version": "1.17",
+  "version": "1.18",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -15187,6 +15187,51 @@
           "display": "🟥🟥 🟨🟨 Eb Part with Lead",
           "detail": "Alto Sax • A/F#m • 3 Sharps",
           "youtube": "https://youtu.be/2AhtoQF9nC4"
+        }
+      ]
+    },
+    {
+      "name": "White Christmas",
+      "artist": "Bing Crosby",
+      "genre": "Christmas",
+      "year": 1942,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/606519",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/EYfBRbBRV5o"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
+          "youtube": "https://youtu.be/iC5tT5PohBg"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • Eb/Cm • 3 Flats",
+          "youtube": "https://youtu.be/5W8HOmIArjU"
+        },
+        {
+          "instrument": "C_Part_Practice",
+          "display": "🟦🟦 🟨🟨 C Part with Lead",
+          "detail": "Violin/Flute • Eb/Cm • 3 Flats",
+          "youtube": "https://youtu.be/RKcEruGPkaM"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • C/Am",
+          "youtube": "https://youtu.be/Icy0F_Gx26E"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • C/Am",
+          "youtube": "https://youtu.be/FbT-aSOOYSY"
         }
       ]
     },
