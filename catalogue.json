@@ -1,5 +1,5 @@
 {
-  "version": "1.19",
+  "version": "1.20",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -3047,13 +3047,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/lPjWMIUbZiI"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/o1T5ZHmjyw4"
         },
         {
