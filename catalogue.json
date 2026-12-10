@@ -1,5 +1,5 @@
 {
-  "version": "1.18",
+  "version": "1.19",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -23,13 +23,13 @@
         {
           "instrument": "C_Part_Practice",
           "display": "🟦🟦 🟨🟨 C Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Violin/Flute • C/Am",
           "youtube": "https://youtu.be/qU11mdwD4-Y"
         },
         {
           "instrument": "Eb_Part_Practice",
           "display": "🟥🟥 🟨🟨 Eb Part with Lead",
-          "detail": "Violin/Flute • A/F#m • 3 Sharps",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
           "youtube": "https://youtu.be/WvywD8zyRxk"
         }
       ]
@@ -83,13 +83,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/PYn1TmDEQMU"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/0KGkUtqVqdU"
         },
         {
@@ -470,13 +470,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/jFVv0_paRzc"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/hDh8XvVzc3Y"
         },
         {
@@ -2582,13 +2582,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/l6MUuoOVjL0"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/EUCceZZEjwI"
         },
         {
@@ -4676,13 +4676,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/CG7aFpPQFlg"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/vMbEDL3x5O4"
         },
         {
@@ -4946,13 +4946,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/EX0JDOT_mHI"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/e1-DrLPi3yg"
         },
         {
@@ -7985,13 +7985,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/NowzG3GTiko"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/O3VapOswEsg"
         },
         {
@@ -8423,13 +8423,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • Ab/Fm • 4 Flats",
+          "detail": "Tenor Sax/Clarinet/Trumpet • Ab/Fm • 4 Flats",
           "youtube": "https://youtu.be/bCL9g2rPkG8"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • Ab/Fm • 4 Flats",
+          "detail": "Tenor Sax/Clarinet/Trumpet • Ab/Fm • 4 Flats",
           "youtube": "https://youtu.be/nclwCiXR80o"
         },
         {
@@ -10619,13 +10619,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/wrjjfSsSvRE"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/4DGt2V1BmjM"
         },
         {
@@ -11891,6 +11891,45 @@
       ]
     },
     {
+      "name": "The Lady is a Tramp Lower Key",
+      "artist": "Frank Sinatra",
+      "genre": "Big Band",
+      "year": 1937,
+      "buy": "https://buymeacoffee.com/rewindmusic/e/465164",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/eUMkbqlIk1w"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
+          "youtube": "https://youtu.be/SVPADEUe7t8"
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • C/Am",
+          "youtube": "https://youtu.be/J77kPQBAcqY"
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/OVJaDcpB0Gk"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • A/F#m • 3 Sharps",
+          "youtube": "https://youtu.be/dASYTh3AxOA"
+        }
+      ]
+    },
+    {
       "name": "The Letter",
       "artist": "The Box Tops",
       "genre": "Pop",
@@ -13019,13 +13058,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/rqoJA8fKgvQ"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/eb3D3R1uamE"
         },
         {
@@ -14883,7 +14922,7 @@
     },
     {
       "name": "Carol Of The Bells Simple",
-      "artist": "Trad",
+      "artist": "Mykola Leontovych",
       "genre": "Christmas",
       "year": 1916,
       "buy": "https://buymeacoffee.com/rewindmusic/e/582448",
@@ -15237,7 +15276,7 @@
     },
     {
       "name": "Carol Of The Bells Lower",
-      "artist": "Trad",
+      "artist": "Mykola Leontovych",
       "genre": "Christmas",
       "year": 1916,
       "buy": "https://buymeacoffee.com/rewindmusic/e/606517",
