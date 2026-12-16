@@ -1,5 +1,5 @@
 {
-  "version": "1.20",
+  "version": "1.21",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -509,13 +509,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • Bb/Gm • 2 Flats",
+          "detail": "Tenor Sax/Clarinet/Trumpet • Bb/Gm • 2 Flats",
           "youtube": "https://youtu.be/EynN4JIoFIM"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • Bb/Gm • 2 Flats",
+          "detail": "Tenor Sax/Clarinet/Trumpet • Bb/Gm • 2 Flats",
           "youtube": "https://youtu.be/6UkcJ9zXce0"
         },
         {
@@ -717,7 +717,7 @@
     },
     {
       "name": "Anyone Who Had a Heart V2",
-      "artist": "D Warwick / C Black",
+      "artist": "Cilla Black",
       "genre": "Pop",
       "year": 1963,
       "buy": "https://buymeacoffee.com/rewindmusic/e/211086",
@@ -725,13 +725,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/8NLqfGLXnqc"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/jTj6qWTLDYo"
         },
         {
@@ -992,13 +992,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/I0tLDjAf96k"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/4zJOyLDTZok"
         }
       ]
@@ -1052,13 +1052,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/0tCzsE40vU4"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/W5Y3D_tbJTs"
         },
         {
@@ -1130,13 +1130,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/IeuIuPCYZNo"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/YQ3ddYZ2WzU"
         },
         {
@@ -1169,13 +1169,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/8rFPJQDw4fw"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/hlf1YuMrWlA"
         },
         {
@@ -1208,13 +1208,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/zRXTIKJUvn4"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/uQ8GQ7bdSf8"
         },
         {
@@ -1247,13 +1247,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/KSS1LMxwK9I"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/p2Bg0txF9a8"
         },
         {
@@ -1335,8 +1335,8 @@
           "youtube": "https://youtu.be/nb3JZU0SIOM"
         },
         {
-          "instrument": "Bb_High_Part",
-          "display": "🟩🟩 Bb High Part",
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
           "detail": "Tenor Sax/Clarinet • A/F#m • 3 Sharps",
           "youtube": "https://youtu.be/lI3ot0Y_Gkg"
         },
@@ -1401,7 +1401,7 @@
     },
     {
       "name": "Blue Moon V2",
-      "artist": "Rogers and Heart",
+      "artist": "Rogers and Hart",
       "genre": "Easy Listening",
       "year": 1934,
       "buy": "https://buymeacoffee.com/rewindmusic/e/211302",
@@ -1409,13 +1409,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/KI3B8C380bY"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/O-108ud0rR8"
         },
         {
@@ -1487,13 +1487,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/tQ-VwSukPbc"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/cX6o4J4IbBA"
         },
         {
@@ -1727,13 +1727,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/5Z3Qnv3MgBo"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • F/Dm • 1 Flat",
+          "detail": "Tenor Sax/Clarinet/Trumpet • F/Dm • 1 Flat",
           "youtube": "https://youtu.be/WZ8zQaELGLE"
         },
         {
@@ -2516,13 +2516,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/2EzbGwhF0QI"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • G/Em • 1 Sharp",
+          "detail": "Tenor Sax/Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/DaZKAtpOcp0"
         },
         {
@@ -6824,13 +6824,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/c5tKfqcbC3g"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • D/Bm • 2 Sharps",
+          "detail": "Tenor Sax/Clarinet/Trumpet • D/Bm • 2 Sharps",
           "youtube": "https://youtu.be/Lj6CmP037zI"
         },
         {
@@ -9014,13 +9014,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • Bb/Gm • 2 Flats",
+          "detail": "Tenor Sax/Clarinet/Trumpet • Bb/Gm • 2 Flats",
           "youtube": "https://youtu.be/Mqj_WgeuYuc"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • Bb/Gm • 2 Flats",
+          "detail": "Tenor Sax/Clarinet/Trumpet • Bb/Gm • 2 Flats",
           "youtube": "https://youtu.be/CQDzObtneb0"
         },
         {
@@ -9438,7 +9438,7 @@
     },
     {
       "name": "Satin Doll",
-      "artist": "Jazz Classic",
+      "artist": "Duke Ellington",
       "genre": "Jazz",
       "year": 1953,
       "buy": "https://buymeacoffee.com/rewindmusic/e/308246",
@@ -9446,13 +9446,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/Hq6L1uctgfY"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/cQSDRKQUWPI"
         },
         {
@@ -10134,7 +10134,7 @@
     },
     {
       "name": "Silent Night Lower Key",
-      "artist": "Christmas",
+      "artist": "Joseph Mohr",
       "genre": "Christmas",
       "year": 1818,
       "buy": "https://buymeacoffee.com/rewindmusic/e/472789",
@@ -10142,13 +10142,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/GCmhsSpfZj8"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/2YIa_uCuwec"
         },
         {
@@ -10173,7 +10173,7 @@
     },
     {
       "name": "Silent Night V2",
-      "artist": "Christmas",
+      "artist": "Joseph Mohr",
       "genre": "Christmas",
       "year": 1818,
       "buy": "https://buymeacoffee.com/rewindmusic/e/319625",
@@ -10502,13 +10502,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/EG0a5PPA1KA"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/6XXsivfkYKg"
         },
         {
@@ -14384,13 +14384,13 @@
         {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/wL18Z1G1tVQ"
         },
         {
           "instrument": "Bb_Part_Practice",
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
-          "detail": "Tenor Sax/Clarinet • C/Am",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
           "youtube": "https://youtu.be/l5BzjIVVi2c"
         }
       ]
@@ -15292,6 +15292,45 @@
           "display": "🟩🟩 🟨🟨 Bb Part with Lead",
           "detail": "Clarinet/Trumpet • G/Em • 1 Sharp",
           "youtube": "https://youtu.be/9xHKg--oFMM"
+        }
+      ]
+    },
+    {
+      "name": "Mull of Kintyre",
+      "artist": "Wings",
+      "genre": "Pop",
+      "year": 1977,
+      "buy": "",
+      "parts": [
+        {
+          "instrument": "Bb_Part",
+          "display": "🟩🟩 Bb Part",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
+          "youtube": ""
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet/Trumpet • C/Am",
+          "youtube": ""
+        },
+        {
+          "instrument": "C_Part",
+          "display": "🟦🟦 C Part",
+          "detail": "Violin/Flute • Bb/Gm • 2 Flats",
+          "youtube": ""
+        },
+        {
+          "instrument": "Eb_Part",
+          "display": "🟥🟥 Eb Part",
+          "detail": "Alto Sax • G/Em • 1 Sharp",
+          "youtube": ""
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • G/Em • 1 Sharp",
+          "youtube": ""
         }
       ]
     }
