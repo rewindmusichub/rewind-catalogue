@@ -1,5 +1,5 @@
 {
-  "version": "1.21",
+  "version": "1.22",
   "songs": [
     {
       "name": "A Christmas Song",
@@ -2546,29 +2546,47 @@
       ]
     },
     {
-      "name": "December 1963",
+      "name": "December 1963 V2",
       "artist": "Frankie Valli",
       "genre": "Pop",
       "year": 1975,
       "buy": "https://buymeacoffee.com/rewindmusic/e/211330",
       "parts": [
         {
+          "instrument": "Bb_Low_Part",
+          "display": "🟩🟩 Bb Low Part",
+          "detail": "Clarinet/Trumpet • C/Am",
+          "youtube": "https://youtu.be/gJEOm6qj6uo"
+        },
+        {
           "instrument": "Bb_Part",
           "display": "🟩🟩 Bb Part",
           "detail": "Tenor Sax/Clarinet • C/Am",
-          "youtube": "https://youtu.be/QPYknLu5lnA"
+          "youtube": "https://youtu.be/pViXdv62-5Q"
+        },
+        {
+          "instrument": "Bb_Part_Practice",
+          "display": "🟩🟩 🟨🟨 Bb Part with Lead",
+          "detail": "Tenor Sax/Clarinet • C/Am",
+          "youtube": "https://youtu.be/N3w723fh7EU"
         },
         {
           "instrument": "C_Part",
           "display": "🟦🟦 C Part",
           "detail": "Violin/Flute • Bb/Gm • 2 Flats",
-          "youtube": "https://youtu.be/nZGuKwiuZr0"
+          "youtube": "https://youtu.be/1VmbaRtEUI0"
         },
         {
           "instrument": "Eb_Part",
           "display": "🟥🟥 Eb Part",
           "detail": "Alto Sax • G/Em • 1 Sharp",
-          "youtube": "https://youtu.be/mjI7UQS6fgk"
+          "youtube": "https://youtu.be/T8ilkZl2pHU"
+        },
+        {
+          "instrument": "Eb_Part_Practice",
+          "display": "🟥🟥 🟨🟨 Eb Part with Lead",
+          "detail": "Alto Sax • G/Em • 1 Sharp",
+          "youtube": "https://youtu.be/3mMSNyJ4Q2Q"
         }
       ]
     },
