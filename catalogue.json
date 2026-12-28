@@ -1,5 +1,9 @@
 {
-  "version": "1.22",
+  "version": "1.23",
+  "oldSheet": {
+    "label": "View Original Sheet",
+    "url": "https://docs.google.com/spreadsheets/d/1I3BqGHwoBvehdgFqDs48XarYzp_sTr-nddvs-1WOn_4/edit?usp=sharing"
+  },
   "songs": [
     {
       "name": "A Christmas Song",
@@ -6677,7 +6681,7 @@
       "name": "Let's Stick Together",
       "artist": "Bryan Ferry",
       "genre": "Pop",
-      "year": 1959,
+      "year": 1976,
       "buy": "https://buymeacoffee.com/rewindmusic/e/241224",
       "parts": [
         {
