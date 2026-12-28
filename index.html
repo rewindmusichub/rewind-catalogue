@@ -54,6 +54,17 @@
       margin-top:0;
       margin-bottom:4px;
     }
+    
+    #oldSheetLink{
+      display:inline-block;
+      margin-left:12px;
+      margin-top:4px;
+      color:#2563eb;
+      font-size:16px;
+      font-weight:bold;
+      text-decoration:underline;
+    }
+    
 
     .card{
       background:white;
@@ -184,6 +195,12 @@
   >
 
   <div id="songCount">Loading...</div>
+  <a id="oldSheetLink"
+   href="#"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="display:none">
+  </a>
 
 </div>
 
@@ -208,12 +225,20 @@ fetch("catalogue.json")
     .then(response => response.json())
     .then(data => {
 
-      document.getElementById("siteVersion")
-        .textContent = "v" + data.version;
+  document.getElementById("siteVersion")
+    .textContent = "v" + data.version;
 
-      buildCatalogue(data.songs);
+  if (data.oldSheet) {
+    const link = document.getElementById("oldSheetLink");
 
-    });
+    link.href = data.oldSheet.url;
+    link.textContent = data.oldSheet.label;
+    link.style.display = "inline-block";
+  }
+
+  buildCatalogue(data.songs);
+
+});
 
 function buildCatalogue(songs){
 
